@@ -12,6 +12,7 @@ Gentle Dimmer is an extension of [[Gentle Wake Up]] by [vlaminck](https://github
 
 * nice user interface
 * slowly dim lights over a period of time
+* virtual controller device enable IFTTT logic with other apps
 * start dimming at a given time, or when the hub mode is changed
 * start from current value, or from specific value if light is off
 * choose colors for color capable lights
