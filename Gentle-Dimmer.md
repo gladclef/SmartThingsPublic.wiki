@@ -33,6 +33,7 @@ These are features that are either planned for a future release, desired by the 
 
 * individual level settings available per light
 * automatic synchronization with alarm clock
+* user defined colors
 
 #### Tabled Features
 
