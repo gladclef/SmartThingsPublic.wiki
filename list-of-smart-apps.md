@@ -4,4 +4,4 @@ There should be links to all smart apps in this repository. There currently are 
 
 _[[template|Smart Apps Template]]_
 
-* [[EZ Dimmer]]
+* [[Gentle Dimmer]]
