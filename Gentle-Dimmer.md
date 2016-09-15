@@ -2,7 +2,7 @@
 
 This smart app allows users to schedule dimmers for their dimmable light bulbs, and includes the ability to slowly "dim" the color of color-capable lights and temperature of temperature-capable lights.
 
-_[[Source for Gentle Dimmer|https://github.com/gladclef/SmartThingsPublic/tree/master/smartapps/smartthings/gentle-dimmer.src]]_
+_[Source for Gentle Dimmer](https://github.com/gladclef/SmartThingsPublic/tree/master/smartapps/smartthings/gentle-dimmer.src)_
 
 ## History
 
