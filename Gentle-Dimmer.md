@@ -6,7 +6,7 @@ _[[Source for Gentle Dimmer|https://github.com/gladclef/SmartThingsPublic/tree/m
 
 ## History
 
-Gentle Dimmer is an extension of [[Gentle Wake Up]] by [[https://github.com/vlaminck/SmartThingsPublic|vlaminck]], with the additional features that [[gladclef|https://github.com/gladclef/SmartThingsPublic]] desired. Many of the features listed below were added by after this extension.
+Gentle Dimmer is an extension of [[Gentle Wake Up]] by [vlaminck](https://github.com/vlaminck/SmartThingsPublic), with the additional features that [[gladclef|https://github.com/gladclef/SmartThingsPublic]] desired. Many of the features listed below were added by after this extension.
 
 ## Features
 
