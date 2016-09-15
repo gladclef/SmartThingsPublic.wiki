@@ -34,6 +34,7 @@ These are features that are either planned for a future release, desired by the 
 * individual level settings available per light
 * automatic synchronization with alarm clock
 * user defined colors
+* when something else changes color, temperature, or level, continue dimming from the new values
 
 #### Tabled Features
 
