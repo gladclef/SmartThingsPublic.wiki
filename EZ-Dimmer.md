@@ -1,10 +1,24 @@
-# Smart App Name
+# Gentle Dimmer
 
-_placeholder description of smart app_
+This smart app allows users to schedule dimmers for their dimmable light bulbs, and includes the ability to slowly "dim" the color of color-capable lights and temperature of temperature-capable lights.
+
+_[[Source for Gentle Dimmer|https://github.com/gladclef/SmartThingsPublic/tree/master/smartapps/smartthings/gentle-dimmer.src]]_
+
+## History
+
+Gentle Dimmer is an extension of [[Gentle Wake Up]] by [[https://github.com/vlaminck/SmartThingsPublic|vlaminck]], with the additional features that [[gladclef|https://github.com/gladclef/SmartThingsPublic]] desired. Many of the features listed below were added by after this extension.
 
 ## Features
 
-* _list of features_
+* nice user interface
+* slowly dim lights over a period of time
+* start dimming at a given time, or when the hub mode is changed
+* start from current value, or from specific value if light is off
+* choose colors for color capable lights
+* choose temperatures for temperature capable lights
+* start from current color or temperature
+* individual color/temperature settings available per light
+* only start automagically when in one of the selected modes
 
 ### Planned, Desired, or Tabled Features
 
@@ -12,20 +26,22 @@ These are features that are either planned for a future release, desired by the 
 
 #### Planned Features
 
-* _list of planned features, or "none"_
+* change start time, just for a day
 
 #### Desired Features
 
-* _list of desired features, or "none"_
+* individual level settings available per light
+* automatic synchronization with alarm clock
 
 #### Tabled Features
 
-* _list of tabled features, or "none"_
+* intermediate color
 
 ## Known Bugs
 
-* _list of known bugs_
+* does not perfectly replicate temperature in color
+* does not start from correct color when set by temperature
 
 ## Releases Notes
 
-* _list of release notes by version and date_
+* 0.9 Many of the features in the list above were added. The feature to set the color to blue or red when dimming starts was replaced by the feature to set the start and end colors. The interface was cluttered a bit to add the new features. Much of the old code was removed, and backwards compatibility was broken to allow for a cleaner code base.
