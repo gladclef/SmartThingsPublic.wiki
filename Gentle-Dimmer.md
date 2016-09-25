@@ -28,6 +28,7 @@ These are features that are either planned for a future release, desired by the 
 #### Planned Features
 
 * change start time, just for a day
+* continue dimming timer if/when dimmers are turned off
 
 #### Desired Features
 
